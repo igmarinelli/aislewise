@@ -803,6 +803,23 @@ function peek(id) {
   );
   dialog.dataset.peek = String(id);
 }
+// Older browsers route backdrop events to the dialog itself, as with its padding.
+if (!("closedBy" in dialog)) {
+  let startedOutside = false;
+  function onBackdrop(event) {
+    if (event.target !== dialog) return false;
+    const rect = dialog.getBoundingClientRect();
+    return event.clientX < rect.left || event.clientX > rect.right ||
+      event.clientY < rect.top || event.clientY > rect.bottom;
+  }
+  dialog.addEventListener("pointerdown", (event) => {
+    startedOutside = onBackdrop(event);
+  });
+  dialog.addEventListener("click", (event) => {
+    if (startedOutside && onBackdrop(event)) dialog.close();
+    startedOutside = false;
+  });
+}
 function sheet(title, html) {
   delete dialog.dataset.peek;
   dialog.innerHTML = `<div class="between"><h2 id="title">${title}</h2>${button("close", icon("x"), "close")}</div><article>${html}</article>`;

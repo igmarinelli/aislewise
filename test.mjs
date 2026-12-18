@@ -24,6 +24,16 @@ try {
           await p.screenshot({ path: `/tmp/aw-${width}-${page}.png` });
         };
       await snap("home");
+      await click("help");
+      await p.tap("dialog h2");
+      const modal = p.locator("dialog[open]");
+      assert.equal(await modal.count(), 1);
+      if (width < 500) await p.touchscreen.tap(10, 10);
+      else await p.mouse.click(10, 10);
+      await modal.waitFor({ state: "hidden" });
+      await click("help");
+      await p.keyboard.press("Escape");
+      await modal.waitFor({ state: "hidden" });
       await click("store:0");
       await snap("paste");
       assert.equal(
