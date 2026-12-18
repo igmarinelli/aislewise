@@ -6,15 +6,195 @@
       name="viewport"
       content="width=device-width,initial-scale=1,viewport-fit=cover"
     />
-    <title>Aislewise · Grocery guide</title>
+    <title>Aislewise – Free Grocery List Organizer by Aisle</title>
+    <meta
+      name="description"
+      content="Paste your grocery list and Aislewise groups items by supermarket aisle and department. Keep quantities, check off items and shop one stop at a time. No signup."
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link rel="canonical" href="https://aislewise.igma.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Aislewise" />
+    <meta property="og:url" content="https://aislewise.igma.app/" />
+    <meta
+      property="og:title"
+      content="Aislewise – Free Grocery List Organizer by Aisle"
+    />
+    <meta
+      property="og:description"
+      content="Paste your grocery list and Aislewise groups items by supermarket aisle and department. Keep quantities, check off items and shop one stop at a time. No signup."
+    />
+    <meta property="og:image" content="https://aislewise.igma.app/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Aislewise showing a grocery checklist for pasta and sauces"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:creator" content="@igmarinelli" />
+    <meta name="twitter:image" content="https://aislewise.igma.app/share.jpg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://aislewise.igma.app/#website",
+            "name": "Aislewise",
+            "url": "https://aislewise.igma.app/",
+            "inLanguage": "en"
+          },
+          {
+            "@type": "WebApplication",
+            "name": "Aislewise",
+            "url": "https://aislewise.igma.app/",
+            "description": "Paste your grocery list and Aislewise groups items by supermarket aisle and department. Keep quantities, check off items and shop one stop at a time. No signup.",
+            "applicationCategory": "ShoppingApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires JavaScript",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "image": "https://aislewise.igma.app/share.jpg",
+            "isPartOf": { "@id": "https://aislewise.igma.app/#website" }
+          }
+        ]
+      }
+    </script>
     <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
-    <header></header>
-    <main></main>
+  <body data-page="home">
+    <header>
+      <div class="identity">
+        <svg class="icon" aria-hidden="true"><use href="i.svg#route"></use></svg
+        >Aislewise
+      </div>
+      <button data-act="help" class="help">
+        <svg class="icon" aria-hidden="true">
+          <use href="i.svg#circle-help"></use>
+        </svg>
+        How it works
+      </button>
+    </header>
+    <main>
+      <div class="intro">
+        <div>
+          <div class="eyebrow">Step 1 of 3</div>
+          <h1>Choose your <br />store<span>.</span></h1>
+        </div>
+        <svg class="bag" viewBox="0 0 160 154" aria-hidden="true">
+          <ellipse cx="87" cy="143" rx="61" ry="6" fill="#dbe6cd"></ellipse>
+          <path
+            d="M8 115Q52 120 27 83T53 32"
+            fill="none"
+            stroke="#40956a"
+            stroke-width="2"
+            stroke-dasharray="4 6"
+          ></path>
+          <circle cx="9" cy="115" r="5" fill="#16805b"></circle>
+          <g transform="rotate(6 90 90)">
+            <path d="M45 65L67 51H144L122 67" fill="#ab622f"></path>
+            <g transform="rotate(-28 65 55)">
+              <rect
+                x="49"
+                y="10"
+                width="29"
+                height="95"
+                rx="15"
+                fill="#efa441"
+              ></rect>
+              <path
+                d="M51 26l13 8m-13 8 13 8m-13 8 13 8"
+                stroke="#ffda89"
+                stroke-width="6"
+                stroke-linecap="round"
+              ></path>
+            </g>
+            <path
+              d="M100 73Q92 32 110 15Q120 31 111 49Q132 18 148 26Q147 51 106 75"
+              fill="#408742"
+            ></path>
+            <path
+              d="M90 73Q74 12 98 4Q110 37 98 66M107 72Q129 39 153 45Q135 74 111 80"
+              fill="#9cc64b"
+            ></path>
+            <circle cx="89" cy="60" r="20" fill="#ff6446"></circle>
+            <path d="M85 44Q84 30 73 31Q74 43 85 44" fill="#315d26"></path>
+            <path d="M41 64H124L118 140H51Z" fill="#f6c074"></path>
+            <path d="M124 64L144 53L136 127L118 140" fill="#d99851"></path>
+            <path
+              d="M65 79Q65 114 84 114T104 79"
+              fill="none"
+              stroke="#915322"
+              stroke-width="5"
+              stroke-linecap="round"
+            ></path>
+          </g>
+        </svg>
+      </div>
+      <p>Paste your grocery list. We’ll group it by aisle and department.</p>
+      <div class="grid">
+        <button data-act="store:0" class="retailer">
+          <span class="brand b0" style="--c: #087942">Publix</span></button
+        ><button data-act="store:1" class="retailer">
+          <span class="brand b1" style="--c: #417420"
+            ><em>Sprouts</em></span
+          ></button
+        ><button data-act="store:2" class="retailer">
+          <span class="brand b2" style="--c: #00674b"
+            >WHOLE<br />FOODS</span
+          ></button
+        ><button data-act="store:3" class="retailer">
+          <span class="brand b3" style="--c: #b42a25"
+            >TRADER JOE’S</span
+          ></button
+        ><button data-act="store:4" class="retailer">
+          <span class="brand b4" style="--c: #0754a5">Kroger</span></button
+        ><button data-act="store:5" class="retailer">
+          <span class="brand b5" style="--c: #005192">ALDI</span></button
+        ><button data-act="store:6" class="retailer">
+          <span class="brand b6" style="--c: #bf1627"
+            ><span>S</span> Safeway</span
+          >
+        </button>
+        <div class="soon">
+          <svg class="icon" aria-hidden="true">
+            <use href="i.svg#store"></use></svg
+          ><strong>Coming soon</strong><small>Target, Walmart, Costco</small>
+        </div>
+      </div>
+      <noscript
+        ><p>Enable JavaScript to organize your grocery list.</p></noscript
+      >
+      <details class="guide">
+        <summary>How Aislewise organizes your grocery list</summary>
+        <p>
+          Aislewise is a free grocery list organizer for Publix, Sprouts, Whole
+          Foods Market, Trader Joe’s, Kroger, ALDI and Safeway. Paste a list
+          from your notes or drop in a text file. Quantities like “3x bananas”
+          and “2 cans of corn” stay with each item.
+        </p>
+        <h2>What if I don’t know the aisle numbers?</h2>
+        <p>
+          Look for common aisle signs. Dry pasta and marinara go together under
+          Pasta &amp; sauces, while canned corn and black beans go under Canned
+          goods. The stops are suggestions, not an exact map of your store.
+        </p>
+        <h2>Can I check off items in any order?</h2>
+        <p>
+          Yes. Open Full list to check off anything you spot early, then return
+          to your current stop. Your list stays in this browser. No account or
+          download is needed.
+        </p>
+      </details>
+    </main>
     <footer>
       <span>Never get lost on a physical shopping experience again</span>
       <a

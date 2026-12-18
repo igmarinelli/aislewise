@@ -703,6 +703,7 @@ function go(page) {
   );
   main.focus({ preventScroll: true });
 }
+const homeMarkup = main.innerHTML;
 main.tabIndex = -1;
 function paint() {
   const { page, shop, items, order, current } = trip,
@@ -716,7 +717,7 @@ function paint() {
   );
   header.innerHTML = `${home || active ? `<div class="identity">${icon("route")}Aislewise</div>` : button("back", icon("arrow-right") + " Back", "back")}${active ? button("list", icon("list-checks") + " Full list", "pill") : home ? button("help", icon("circle-help") + " How it works", "help") : wordmark(shop)}`;
   if (home) {
-    main.innerHTML = `<div class="intro"><div><div class="eyebrow">Step 1 of 3</div><h1>Choose your <br>store<span>.</span></h1></div>${bag}</div><p>Paste your grocery list next. We’ll organize it by section.</p><div class="grid">${stores.map(([name], i) => button("store:" + i, wordmark(i), "retailer")).join("")}<div class="soon">${icon("store")}<strong>Coming soon</strong><small>Target, Walmart, Costco</small></div></div>`;
+    main.innerHTML = homeMarkup;
     return;
   }
   if (page === "paste") {

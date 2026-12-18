@@ -1238,3 +1238,29 @@ textarea.dragging {
   outline: 3px dashed var(--brand);
   background: var(--tint);
 }
+
+body {
+  --brand: #106744;
+}
+.guide {
+  margin: 20px auto 0;
+  max-width: 550px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+.guide summary {
+  text-align: center;
+  padding: 10px 0;
+  cursor: pointer;
+  font-weight: 650;
+}
+.guide p {
+  font-size: 15px;
+  margin: 9px 0 16px;
+}
+.guide h2 {
+  font-size: 17px;
+  letter-spacing: -0.3px;
+  color: var(--ink);
+}

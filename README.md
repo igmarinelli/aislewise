@@ -5,6 +5,8 @@ You’re at checkout when you notice the marinara at the bottom of your list. Yo
 
 **Aislewise puts them together.** Paste a grocery list in any order and get a shopping guide organized by the signs you’ll see in the store. No account, no download, no aisle numbers to look up.
 
+<p align="center"><a href="https://aislewise.igma.app/"><strong>Try Aislewise →</strong></a></p>
+
 <p align="center">
   <img src="docs/screenshots/stores.png" width="31%" alt="Choose a supermarket from seven options, including Whole Foods and Publix" />
   <img src="docs/screenshots/stops.png" width="31%" alt="Nine groceries grouped into five stops, from Produce to Frozen" />
