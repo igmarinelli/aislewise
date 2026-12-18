@@ -1,0 +1,8 @@
+node_modules/
+.wrangler/
+.DS_Store
+.env*
+.dev.vars*
+/v[0-9]*/
+/Aislewise.html
+/wrangler.jsonc

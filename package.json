@@ -1,0 +1,14 @@
+{
+  "devDependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "lucide-static": "^1.94.0",
+    "playwright-core": "^1.66.1",
+    "wrangler": "^4.176.0"
+  },
+  "scripts": {
+    "dev": "wrangler pages dev public --port 8791",
+    "test": "node test.mjs && node clusters-test.mjs && node aisle-test.mjs"
+  },
+  "name": "aislewise",
+  "private": true
+}
