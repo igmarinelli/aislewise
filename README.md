@@ -1,17 +1,26 @@
-# Aislewise
+<h1 align="center">Aislewise</h1>
+<p align="center"><strong>Drop your list. See your stops. Go.</strong></p>
 
-Mobile-first grocery guide. Paste a list, review suggested aisle groups and shop one stop at a time. Common grocery categories are heuristics, not an inventory or floor plan for a specific branch. The list and optional store preferences stay in browser storage.
+You’re at checkout when you notice the marinara at the bottom of your list. You walked right past it when you picked up the pasta.
 
-## GitHub → Cloudflare Pages
+**Aislewise puts them together.** Paste a grocery list in any order and get a shopping guide organized by the signs you’ll see in the store. No account, no download, no aisle numbers to look up.
 
-Create a **Pages** project using Git integration, not a Worker. Select this repository, production branch `main`, framework preset **None**, build command `exit 0`, build output directory `public`, and leave the root directory at its default. No secrets, bindings or API keys are required. The shipped HTML, CSS, JS, font, icons, headers and asset licenses are already in `public/`.
+<p align="center">
+  <img src="docs/screenshots/stores.png" width="31%" alt="Choose a supermarket from seven options, including Whole Foods and Publix" />
+  <img src="docs/screenshots/stops.png" width="31%" alt="Nine groceries grouped into five stops, from Produce to Frozen" />
+  <img src="docs/screenshots/shopping.png" width="31%" alt="Pasta and sauces: dry pasta checked off, marinara still to pick, and a shortcut to canned goods" />
+</p>
 
-Test the assigned pages.dev address before adding `aislewise.igma.app` under Custom domains. After connecting Git, pushes to `main` trigger production updates when automatic deployments are enabled. Use a branch for preview deployments.
+## One hand on the cart, one stop on screen
 
-## Development
+1. **Drop your list.** Paste from Notes or a group chat, or drag in a text file. Quantities like `3x bananas` and `2 cans of corn` come along, too.
+2. **See your stops.** Dry pasta goes with marinara. Canned corn goes with black beans. Frozen corn waits until the end.
+3. **Go.** See just what you need for the current stop. Spot something early? Check it off without losing your place.
 
-Use Node 22+ and Chrome. Run `npm ci`, then `npm run dev`. In a second terminal run `npm test` against localhost:8791. The tests use fresh Chrome profiles, sample lists and mobile viewport sizes. `python3 standalone.py` optionally exports a standalone copy for local review; Pages does not need it.
+Choose **Publix, Sprouts, Whole Foods, Trader Joe’s, Kroger, ALDI or Safeway**. Try the sample list for a quick tour. The guide uses common aisle signs rather than assuming every store has the same floor plan.
 
-## Improving aisle groups
+## Behind the cart
 
-In `public/app.js`, keep department IDs stable. Check priority and phrase matching in `recognize` and `identify`, plus trip order in `route`. Add regression cases to `clusters-test.mjs` for ambiguous products, amounts, multiword phrases and food forms. Test an empty browser profile before relying on saved preferences. Use public retailer category labels and observations, not private shopping lists. Research notes live in `research/` and are not served by Pages.
+Built with **HTML, CSS, JavaScript and SVG** for the mobile web. Grocery grouping runs in your browser, and your list stays on your device. Tested with **Playwright** in Chrome and packaged for **Cloudflare Workers**.
+
+AI development credit from [@igmarinelli](https://x.com/igmarinelli): **GPT 6.3 Astra**.
