@@ -7,7 +7,7 @@
   },
   "scripts": {
     "dev": "wrangler pages dev public --port 8791",
-    "test": "node test.mjs && node clusters-test.mjs && node aisle-test.mjs"
+    "test": "node test.mjs && node clusters-test.mjs && node aisle-test.mjs && node brazil-test.mjs"
   },
   "name": "aislewise",
   "private": true
