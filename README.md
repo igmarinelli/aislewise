@@ -19,7 +19,7 @@ You’re at checkout when you notice the marinara at the bottom of your list. Yo
 2. **See your stops.** Dry pasta goes with marinara. Canned corn goes with black beans. Frozen corn waits until the end.
 3. **Go.** See just what you need for the current stop. Spot something early? Check it off without losing your place.
 
-Choose **Publix, Sprouts, Whole Foods, Trader Joe’s, Kroger, ALDI or Safeway**. Try the sample list for a quick tour. The guide uses common aisle signs rather than assuming every store has the same floor plan.
+Choose from **US** (**Publix, Sprouts, Whole Foods, Trader Joe’s, Kroger, ALDI, Safeway**) or **Brazil** (**Pão de Açúcar, Carrefour, Assaí, Atacadão, Mercado Extra, Oba Hortifruti, Supermercados BH**), with English and Brazilian Portuguese grocery recognition, units, and aisle signs. Try the sample list for a quick tour. The guide uses common aisle signs rather than assuming every store has the same floor plan.
 
 ## Behind the cart
 

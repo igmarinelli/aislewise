@@ -9,7 +9,7 @@
     <title>Aislewise – Free Grocery List Organizer by Aisle</title>
     <meta
       name="description"
-      content="Paste your grocery list and Aislewise groups items by supermarket aisle and department. Keep quantities, check off items and shop one stop at a time. No signup."
+      content="Paste your grocery list and Aislewise groups items by supermarket aisle and department across US and Brazilian chains. Keep quantities, check off items and shop one stop at a time. No signup."
     />
     <meta name="robots" content="index,follow,max-image-preview:large" />
     <link rel="canonical" href="https://aislewise.igma.app/" />
@@ -140,6 +140,27 @@
         </svg>
       </div>
       <p>Paste your grocery list. We’ll group it by aisle and department.</p>
+      <div class="regionbar" role="tablist" aria-label="Country">
+        <button data-act="region:us" role="tab" aria-selected="true" class="on">
+          <svg class="flag" viewBox="0 0 18 12" aria-hidden="true">
+            <rect width="18" height="12" rx="2" fill="#fff" />
+            <path
+              d="M0 0h18v1.7H0zm0 3.4h18v1.7H0zm0 3.4h18v1.7H0zm0 3.4h18V12H0z"
+              fill="#b22234"
+            />
+            <rect width="8" height="6.8" fill="#3c3b6e" />
+          </svg>
+          United States
+        </button>
+        <button data-act="region:br" role="tab" aria-selected="false">
+          <svg class="flag" viewBox="0 0 18 12" aria-hidden="true">
+            <rect width="18" height="12" rx="2" fill="#009b3a" />
+            <path d="M9 1.5 16.2 6 9 10.5 1.8 6Z" fill="#ffdf00" />
+            <circle cx="9" cy="6" r="2.4" fill="#002776" />
+          </svg>
+          Brasil
+        </button>
+      </div>
       <div class="grid">
         <button data-act="store:0" class="retailer">
           <span class="brand b0" style="--c: #087942">Publix</span></button
@@ -176,10 +197,12 @@
       <details class="guide">
         <summary>How Aislewise organizes your grocery list</summary>
         <p>
-          Aislewise is a free grocery list organizer for Publix, Sprouts, Whole
-          Foods Market, Trader Joe’s, Kroger, ALDI and Safeway. Paste a list
-          from your notes or drop in a text file. Quantities like “3x bananas”
-          and “2 cans of corn” stay with each item.
+          Aislewise is a free grocery list organizer for US supermarkets
+          (Publix, Sprouts, Whole Foods Market, Trader Joe’s, Kroger, ALDI and
+          Safeway) and Brazilian supermarkets (Pão de Açúcar, Carrefour, Assaí,
+          Atacadão, Mercado Extra, Oba Hortifruti and Supermercados BH). Paste a
+          list from your notes or drop in a text file. Quantities like “3x
+          bananas” and “2 cans of corn” stay with each item.
         </p>
         <h2>What if I don’t know the aisle numbers?</h2>
         <p>
